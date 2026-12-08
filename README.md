@@ -34,12 +34,6 @@ I am a 2027 CS-track undergraduate (Digital Media Technology, top 20%) focused o
 
 ---
 
-## Open-Source Contributions / 开源社区贡献
-
-- **[AstrBot (`48k★`)](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3Awhatevertogo+is%3Amerged)** — **10 Merged PRs** covering runtime hot-path optimization & deferred SDK imports (`#11167`, `#11496`, `#11498`, `#11499`, `#11500`), Docker `tini` init process reaping (`#11671`), provider fail-fast health checks & retries (`#11562`), and CI AST selective pytest / flaky test fixes (`#11468`, `#11627`, `#11640`). Collaborating on Rust/PyO3 native worker plugin runtime (`AstrBot#11317`, `astrbot-sdk#7`).
-- **[FishTool](https://github.com/FORK-is-coding/FishTool/pulls?q=is%3Apr+author%3Awhatevertogo+is%3Amerged)** — **2 Merged PRs** (`#134`, `#136`): 4-band fingerprint batch deduplication, SQLite WAL isolated atomic backup, and usage/comment ingestion optimization.
-
----
 
 ## Technical Writing / 技术博客
 
