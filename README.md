@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>whatevertogo (吕东成)</h1>
+  <h1>whatevertogo </h1>
   <p><strong>AI Agent Infra · LLM Systems · High-Concurrency Rust Backend</strong></p>
   <p>2027 Undergrad · Chengdu, China · Open to AI Agent / Infra Internships &amp; 2027 Early Grad Roles</p>
   <p>
