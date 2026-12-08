@@ -7,8 +7,6 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/whatevertogo/astrcodey"><strong>AstrCode (64★)</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://www.npmjs.com/package/@whatevertogo/astrcode"><strong>npm Package</strong></a>
-    &nbsp;·&nbsp;
     <a href="mailto:1879483647@qq.com"><strong>Email</strong></a>
   </p>
 </div>
