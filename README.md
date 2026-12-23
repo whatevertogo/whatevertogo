@@ -15,7 +15,7 @@
 
 ## About / 关于我
 
-I am a 2027 CS-track undergraduate (Digital Media Technology, top 20%) focused on **AI Agent Infrastructure**, **LLM application systems**, and **high-concurrency Rust backend engineering**. I like building tools that remove friction, keep architecture honest, and hold up under real benchmarks.
+I am a 2027 CS-track undergraduate (Digital Media Technology) focused on **AI Agent Infrastructure**, **LLM application systems**, and **high-concurrency Rust backend engineering**. I like building tools that remove friction, keep architecture honest, and hold up under real benchmarks.
 
 2027 届本科在读，专注 **AI Agent Infra、大模型应用系统与高并发 Rust 后端**。偏爱边界清晰、经得起真实压测与生产检验的工程底座——曾主导消费级具身机器人核心对话 Agent 后端 0→1 重构、端侧单进程长期记忆引擎及 30B 全双工语音交互系统落地。
 
